@@ -69,6 +69,7 @@
             this.label4.Size = new System.Drawing.Size(73, 13);
             this.label4.TabIndex = 3;
             this.label4.Text = "кольчуга 100";
+            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // label5
             // 
@@ -78,6 +79,7 @@
             this.label5.Size = new System.Drawing.Size(112, 13);
             this.label5.TabIndex = 4;
             this.label5.Text = "залізні обладунки 60";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // label6
             // 
@@ -87,6 +89,7 @@
             this.label6.Size = new System.Drawing.Size(89, 13);
             this.label6.TabIndex = 5;
             this.label6.Text = "бронежилет 130";
+            this.label6.Click += new System.EventHandler(this.label6_Click);
             // 
             // label2
             // 
@@ -96,6 +99,7 @@
             this.label2.Size = new System.Drawing.Size(70, 13);
             this.label2.TabIndex = 10;
             this.label2.Text = "автомат 130";
+            this.label2.Click += new System.EventHandler(this.label2_Click_1);
             // 
             // label7
             // 
@@ -105,6 +109,7 @@
             this.label7.Size = new System.Drawing.Size(41, 13);
             this.label7.TabIndex = 9;
             this.label7.Text = "меч 60";
+            this.label7.Click += new System.EventHandler(this.label7_Click);
             // 
             // label8
             // 
@@ -114,6 +119,7 @@
             this.label8.Size = new System.Drawing.Size(70, 13);
             this.label8.TabIndex = 8;
             this.label8.Text = "пістолет 100";
+            this.label8.Click += new System.EventHandler(this.label8_Click);
             // 
             // label9
             // 
@@ -123,6 +129,7 @@
             this.label9.Size = new System.Drawing.Size(38, 13);
             this.label9.TabIndex = 7;
             this.label9.Text = "ніж 20";
+            this.label9.Click += new System.EventHandler(this.label9_Click);
             // 
             // labelweapons
             // 

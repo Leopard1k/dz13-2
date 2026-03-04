@@ -107,12 +107,77 @@ namespace WindowsFormsApp2.baseEntity
 
         private void button1_Click(object sender, EventArgs e)
         {
+            Random rnd = new Random();
 
+
+            int chance = rnd.Next(1, 101);
+
+
+            if (chance <= 25)
+            {
+                Form2 secondForm = new Form2();
+
+                // Открываем её
+                secondForm.Show();
+
+                // (Опционально) Если нужно закрыть текущую форму:
+                // this.Hide(); 
+            }
+            else if (chance <= 50)
+            {
+                Form3 thirdForm = new Form3();
+
+                // Открываем её
+                thirdForm.Show();
+
+                // (Опционально) Если нужно закрыть текущую форму:
+                // this.Hide(); 
+            }
+            else if (chance <= 75)
+            {
+                int choice = rnd.Next(1, 5);
+
+                // Визначаємо, що означає кожне число
+                switch (choice)
+                {
+                    case 1:
+                        MessageBox.Show("ви знайшли грошщі + 100");
+                        Player player = new Player();
+                        player.Money += 100; // Додаємо гроші гравцю
+                        break; // <-- Add break to prevent fall-through
+                    case 2:
+                        MessageBox.Show("ви знайшли зілля регенерації + додаткових 20hp");
+                        Player.player playerStats = new Player.player();
+                        playerStats.Health += 20; 
+                        break;
+                    case 3:
+                        MessageBox.Show("ви знайшли зілля сили +5 до сили");
+                        Player.player playerStats2 = new Player.player();
+                        playerStats2.Strength += 5;
+                        break;
+                    case 4:
+                        MessageBox.Show("ви загубили 20 монет");
+                        Player.player playerStats3 = new Player.player();
+                        playerStats3.Money -= 20;
+                        break;
+                    case 5:
+                        MessageBox.Show("ви впали і підвернули ногу -20hp");
+                        Player.player playerStats4 = new Player.player();
+                        playerStats4.Health += 20;
+                        
+                        break;
+                }
+            }
         }
 
         private void label2_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            this.Hide();
         }
     }
     
